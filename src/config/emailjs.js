@@ -6,9 +6,9 @@
 // 4. Copy the service ID, template ID, and public key here
 
 export const emailjsConfig = {
-  serviceId: 'service_s0dquht', // Replace with your EmailJS service ID
-  templateId: 'template_8s4avle', // Replace with your EmailJS template ID
-  publicKey: 'zh3Gt9Yg5sVEnyg4a', // Replace with your EmailJS public key
+  serviceId: 'service_a9r9e28', // Replace with your EmailJS service ID
+  templateId: 'template_z28p5yw', // Replace with your EmailJS template ID
+  publicKey: '7GGV9o4Sq-cvbSjj_', // Replace with your EmailJS public key
   recipientEmail: 'bolajionatunde@gmail.com' // Your email address
 };
 

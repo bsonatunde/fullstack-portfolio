@@ -18,13 +18,14 @@
   --border-strong: rgba(23, 33, 43, 0.32);
   --shadow: 7px 7px 0 rgba(23, 33, 43, 0.12);
   --primary: #17212b;
-  --primary-soft: #dce761;
+  --primary-soft: #d4efeb;
   --accent: #e65d3e;
   --accent-dark: #c7472b;
   --accent-soft: #f6ddd3;
-  --acid: #dce761;
+  --teal: #62c6bd;
+  --acid: var(--teal);
   --ink: #17212b;
-  --brand-green: #dce761;
+  --brand-green: #62c6bd;
   --radius: 4px;
 }
 

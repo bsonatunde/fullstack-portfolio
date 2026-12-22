@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter } from 'lucide-react';
-// eslint-disable-next-line no-unused-vars
 import emailjs from '@emailjs/browser';
 import { emailjsConfig } from '../config/emailjs';
 import './Contact.css';
@@ -23,6 +22,8 @@ const Contact = () => {
       ...prev,
       [name]: value
     }));
+    setSubmitMessage('');
+    setIsError(false);
   };
 
   const handleSubmit = async (e) => {
@@ -58,17 +59,15 @@ const Contact = () => {
       setFormData({ name: '', email: '', subject: '', message: '' });
     } catch (error) {
       console.error('Email sending failed:', error);
-      const errorMessage = error?.message?.includes('not configured')
-        ? 'Email service not configured yet. Please check the setup instructions in README.md'
-        : 'Sorry, there was an error sending your message. Please try again or contact me directly.';
+      const errorDetails = error?.text || error?.message;
+      const isConfigurationError = String(errorDetails || '').toLowerCase().includes('not configured');
+      const errorMessage = isConfigurationError
+        ? 'Email service is not configured. Use the direct email option below.'
+        : `Email could not be sent${error?.status ? ` (status ${error.status})` : ''}.${errorDetails ? ` ${errorDetails}` : ''} Use the direct email option below.`;
       setSubmitMessage(errorMessage);
       setIsError(true);
     } finally {
       setIsSubmitting(false);
-      setTimeout(() => {
-        setSubmitMessage('');
-        setIsError(false);
-      }, 5000);
     }
   };
 
@@ -110,6 +109,8 @@ const Contact = () => {
       url: 'https://x.com/bhinary_jay'
     }
   ];
+
+  const fallbackMailto = `mailto:${emailjsConfig.recipientEmail}?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`)}`;
 
   return (
     <section id="contact" className="section contact-section">
@@ -197,8 +198,13 @@ const Contact = () => {
           >
             <form className="contact-form" onSubmit={handleSubmit}>
               {submitMessage && (
-                <div className={`message ${isError ? 'error' : 'success'}`}>
+                <div className={`message ${isError ? 'error' : 'success'}`} role={isError ? 'alert' : 'status'}>
                   {submitMessage}
+                  {isError && (
+                    <a className="email-fallback" href={fallbackMailto}>
+                      Open a prefilled email
+                    </a>
+                  )}
                 </div>
               )}
               

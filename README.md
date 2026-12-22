@@ -48,7 +48,7 @@ This portfolio showcases Bolaji Onatunde's expertise in:
   - Backend Development (Node.js, Python, databases, etc.)
   - Mobile Development (React Native, Flutter, etc.)
   - Tools & Technologies (Git, Docker, AWS, etc.)
-- Visual progress bars showing proficiency levels
+- Technology tags grouped by category
 
 ### 4. Projects Section
 - Filterable project gallery
@@ -84,7 +84,7 @@ This portfolio showcases Bolaji Onatunde's expertise in:
 - **Icons**: Lucide React for consistent iconography
 - **Storage**: Local Storage for project data persistence
 - **Build Tool**: Create React App
-- **Fonts**: Inter font family from Google Fonts
+- **Fonts**: System sans-serif and Georgia display type
 
 ## Getting Started
 
@@ -161,10 +161,11 @@ You can add projects in two ways:
 
 ### Styling Customization
 
-The portfolio uses CSS modules with consistent color schemes:
-- Primary colors: `#667eea` and `#764ba2` (gradient)
-- Background: `#f8f9fa` for sections
-- Text: `#1a1a1a` for headings, `#666` for body text
+The portfolio uses a consistent color scheme:
+- Ink: `#17212b`
+- Coral: `#e65d3e`
+- Teal: `#62c6bd`
+- Paper: `#f3efe5`
 
 Update these colors in the respective CSS files to match your brand.
 
@@ -246,12 +247,20 @@ The contact form uses EmailJS to send emails directly to your inbox. To set it u
 3. Connect your email account and verify
 
 
-### 3. Configure Your App
+### 3. Create and Configure the Email Template
+1. Create a template in the EmailJS dashboard.
+2. Set its **To Email** field to `{{to_email}}`.
+3. Set **Reply-To** to `{{from_email}}` and **Subject** to `{{subject}}`.
+4. Include `{{from_name}}` and `{{message}}` in the email body.
+
+### 4. Configure Your App
 1. Open `src/config/emailjs.js`
 2. Replace the placeholder values with your actual EmailJS credentials:
    - `serviceId`: Your EmailJS service ID
    - `templateId`: Your EmailJS template ID
    - `publicKey`: Your EmailJS public key
+
+The form displays EmailJS errors and offers a prefilled `mailto:` fallback if delivery fails.
 
 ### 5. Test the Contact Form
 1. Visit your portfolio at `http://localhost:3000`
