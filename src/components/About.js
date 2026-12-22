@@ -23,27 +23,26 @@ const About = () => {
         >
           <h2 className="section-title">About Me</h2>
           <p className="section-subtitle">
-            Passionate developer with expertise in both web and mobile technologies
+            I build web and mobile software, from the interface to the systems behind it.
           </p>
         </motion.div>
 
         <div className="about-grid">
           <motion.div
             className="about-summary-card"
-            initial={{ opacity: 0, x: -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
           >
             <div className="about-tag">My Journey</div>
             <h3>Building modern web and mobile products with purpose</h3>
             <p>
-              I'm Bolaji Onatunde, a passionate fullstack and mobile developer with expertise in creating modern web applications and mobile solutions. With a strong foundation in both frontend and backend technologies, I deliver exceptional user experiences and robust functionality.
+              I&apos;m a full-stack and mobile developer based in Lagos, Nigeria. I work on web applications, APIs, and mobile products, taking projects from the interface through the services and data behind them.
             </p>
             <p>
-              My expertise spans from frontend development with modern frameworks to backend API development, database design, and mobile app development. I believe in writing clean, maintainable code and creating user experiences that delight and engage users.
+              I value clear communication, maintainable code, and thoughtful user experiences. I like to understand the problem first, then choose a straightforward approach and build it carefully.
             </p>
-            <p>When I'm not coding, I enjoy staying abreast of emerging technology trends, contributing to open-source initiatives, and collaborating with fellow developers to build innovative, high-impact solutions. I am passionate about continuous learning and leveraging technology to solve real-world challenges.            </p>
 
             <div className="about-highlights">
               <h4>What I Bring</h4>
@@ -60,8 +59,8 @@ const About = () => {
 
           <motion.div
             className="about-stats-panel"
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             viewport={{ once: true }}
           >

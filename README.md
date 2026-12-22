@@ -12,7 +12,7 @@ This portfolio showcases Bolaji Onatunde's expertise in:
 
 ## Contact
 
-- **Email**: onatunde.samuel@gmail.com
+- **Email**: bolajionatunde@gmail.com
 - **GitHub**: https://github.com/bsonatunde
 - **LinkedIn**: https://www.linkedin.com/in/bolaji-onatunde-b42130100/
 - **Twitter**: https://x.com/bhinary_jay
@@ -23,7 +23,7 @@ This portfolio showcases Bolaji Onatunde's expertise in:
 - **Professional Design**: Clean, modern interface with smooth animations
 - **Responsive Layout**: Works perfectly on all devices and screen sizes
 - **Project Showcase**: Dedicated section to upload and display your projects
-- **Skills Display**: Visual representation of your technical skills with progress bars
+- **Skills Display**: Grouped technology tags for web, backend, mobile, and tooling
 - **Contact Form**: Functional contact form for potential clients and employers
 - **Interactive Navigation**: Smooth scrolling and mobile-friendly navigation
 - **Dynamic Project Upload**: Add new projects through an intuitive upload interface

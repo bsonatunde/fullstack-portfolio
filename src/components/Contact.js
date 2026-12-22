@@ -76,8 +76,8 @@ const Contact = () => {
     {
       icon: <Mail size={24} />,
       title: 'Email',
-      value: 'onatunde.samuel@gmail.com',
-      link: 'mailto:onatunde.samuel@gmail.com'
+      value: 'bolajionatunde@gmail.com',
+      link: 'mailto:bolajionatunde@gmail.com'
     },
     {
       icon: <Phone size={24} />,
@@ -129,8 +129,8 @@ const Contact = () => {
         <div className="contact-content">
           <motion.div
             className="contact-info"
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
           >
@@ -190,8 +190,8 @@ const Contact = () => {
 
           <motion.div
             className="contact-form-container"
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
             viewport={{ once: true }}
           >

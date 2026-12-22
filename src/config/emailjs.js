@@ -9,7 +9,7 @@ export const emailjsConfig = {
   serviceId: 'service_s0dquht', // Replace with your EmailJS service ID
   templateId: 'template_8s4avle', // Replace with your EmailJS template ID
   publicKey: 'zh3Gt9Yg5sVEnyg4a', // Replace with your EmailJS public key
-  recipientEmail: 'onatunde.samuel@gmail.com' // Your email address
+  recipientEmail: 'bolajionatunde@gmail.com' // Your email address
 };
 
 // EmailJS Template Variables (these should match your template):

@@ -20,7 +20,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <div className="hero-eyebrow">BSONAT</div>
+            <div className="hero-eyebrow">Full-stack &amp; mobile developer · Lagos, Nigeria</div>
 
             <motion.h1
               className="hero-title"
@@ -37,7 +37,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.25 }}
             >
-              Fullstack & Mobile Developer at <span>BSONAT</span>
+              I design and build for the web and mobile.
             </motion.p>
 
             <motion.p
@@ -46,7 +46,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              I build dependable digital products with clean code, intuitive interfaces, and a focus on real business results.
+              I work across the stack to turn practical ideas into useful, well-crafted digital products.
             </motion.p>
 
             <motion.div
@@ -75,7 +75,7 @@ const Hero = () => {
               <a href="https://www.linkedin.com/in/bolaji-onatunde-b42130100/" target="_blank" rel="noopener noreferrer">
                 <Linkedin size={22} />
               </a>
-              <a href="mailto:onatunde.samuel@gmail.com">
+              <a href="mailto:bolajionatunde@gmail.com" aria-label="Email Bolaji">
                 <Mail size={22} />
               </a>
             </motion.div>
@@ -92,7 +92,7 @@ const Hero = () => {
             </div>
             <div className="hero-photo-caption">
               <span>Bolaji Onatunde</span>
-              <small>Fullstack & Mobile Developer</small>
+              <small>Full-stack &amp; mobile developer</small>
             </div>
           </motion.div>
         </div>

@@ -19,7 +19,7 @@ const Header = () => {
       <div className="container">
         <nav className="nav">
           <Link to="/" className="logo" onClick={closeMenu}>
-            <span className="logo-mark">B</span>
+            <span className="logo-name">Bolaji Onatunde</span>
           </Link>
           
           <div className={`nav-links ${isMenuOpen ? 'nav-links-open' : ''}`}>
@@ -28,12 +28,10 @@ const Header = () => {
             <a href="#skills" onClick={closeMenu}>Skills</a>
             <a href="#projects" onClick={closeMenu}>Projects</a>
             <a href="#contact" onClick={closeMenu}>Contact</a>
-            <Link to="/upload" className="btn btn-primary" onClick={closeMenu}>
-              Upload Project
-            </Link>
+            <a href="#contact" className="nav-cta" onClick={closeMenu}>Let&apos;s talk <span aria-hidden="true">↗</span></a>
           </div>
 
-          <button className="menu-toggle" onClick={toggleMenu}>
+          <button className="menu-toggle" onClick={toggleMenu} aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={isMenuOpen}>
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </nav>

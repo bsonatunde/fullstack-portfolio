@@ -1,5 +1,5 @@
 import React from 'react';
-import { Heart, Github, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 import './Footer.css';
 
 const Footer = () => {
@@ -13,7 +13,7 @@ const Footer = () => {
             <span className="footer-logo-mark">B</span>
           </div>
           <p className="footer-copy">
-            Crafted by Bolaji Onatunde with a focus on clean design, strong interactions, and reliable delivery.
+            Independent developer building thoughtful web and mobile products.
           </p>
         </div>
 
@@ -27,7 +27,7 @@ const Footer = () => {
 
         <div className="footer-contact-group">
           <h4>Connect</h4>
-          <a href="mailto:onatunde.samuel@gmail.com">onatunde.samuel@gmail.com</a>
+          <a href="mailto:bolajionatunde@gmail.com">bolajionatunde@gmail.com</a>
           <div className="footer-social">
             <a href="https://github.com/bsonatunde" target="_blank" rel="noopener noreferrer" aria-label="Github">
               <Github size={18} />
@@ -35,7 +35,7 @@ const Footer = () => {
             <a href="https://www.linkedin.com/in/bolaji-onatunde-b42130100/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin size={18} />
             </a>
-            <a href="mailto:onatunde.samuel@gmail.com" aria-label="Email">
+            <a href="mailto:bolajionatunde@gmail.com" aria-label="Email">
               <Mail size={18} />
             </a>
           </div>
@@ -44,9 +44,7 @@ const Footer = () => {
 
       <div className="footer-bottom">
         <p>© {currentYear} B. All rights reserved.</p>
-        <p className="footer-love">
-          Made with <Heart size={14} className="heart" /> for modern digital products.
-        </p>
+        <p>Based in Lagos, Nigeria.</p>
       </div>
     </footer>
   );

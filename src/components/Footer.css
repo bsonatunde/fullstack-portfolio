@@ -1,7 +1,7 @@
 /* Footer */
 .footer {
-  background: #ffffff; /* white background */
-  color: #0f172a; /* near-black text */
+  background: var(--bg);
+  color: var(--text);
   padding: 3rem 0 1.5rem;
 }
 
@@ -11,14 +11,14 @@
   gap: 2.5rem;
   align-items: flex-start;
   padding-bottom: 1.75rem;
-  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  border-bottom: 1px solid var(--border);
 }
 
 .footer-logo {
   font-size: 1.6rem;
   font-weight: 800;
   letter-spacing: 0.08em;
-  color: #0f172a; /* black */
+  color: var(--text);
   margin-bottom: 1rem;
 }
 
@@ -29,16 +29,16 @@
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: #0f766e; /* header green */
+  background: var(--accent);
   color: #ffffff;
   font-weight: 800;
-  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
+  box-shadow: none;
 }
 
 .footer-copy {
   margin: 0;
   max-width: 420px;
-  color: #334155; /* subtle dark text */
+  color: var(--muted);
   line-height: 1.9;
 }
 
@@ -52,21 +52,21 @@
 .footer-links-group h4,
 .footer-contact-group h4 {
   margin: 0;
-  color: #0f172a;
+  color: var(--text);
   font-size: 1.05rem;
   font-weight: 700;
 }
 
 .footer-links-group a,
 .footer-contact-group a {
-  color: #0f172a;
+  color: var(--muted);
   text-decoration: none;
   transition: color 0.2s ease, transform 0.15s ease;
 }
 
 .footer-links-group a:hover,
 .footer-contact-group a:hover {
-  color: #0f766e; /* accent green */
+  color: var(--accent);
   transform: translateX(4px);
 }
 
@@ -80,15 +80,15 @@
   height: 42px;
   display: inline-grid;
   place-items: center;
-  border-radius: 10px;
-  background: rgba(15, 118, 110, 0.08); /* subtle green tint */
-  color: #0f766e;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent);
   transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
 }
 
 .footer-social a:hover {
   transform: translateY(-4px);
-  background: #0f766e;
+  background: var(--accent);
   color: #ffffff;
 }
 
@@ -99,25 +99,8 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
-  color: #475569; /* muted dark */
+  color: var(--muted);
   font-size: 0.95rem;
-}
-
-.footer-love {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-}
-
-.heart {
-  color: #0f766e; /* green heart */
-  animation: heartbeat 2s ease-in-out infinite;
-}
-
-@keyframes heartbeat {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.08); }
-  100% { transform: scale(1); }
 }
 
 @media (max-width: 992px) {
